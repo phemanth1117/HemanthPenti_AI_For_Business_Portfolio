@@ -54,7 +54,6 @@ Throughout this course, I used generative AI, including Chatgpt, as a supplement
 - Project 7 Chapter 16: Natural Language Processing<br>
 
 ## Link to the Project Notebooks<br>
+[View All Seven Completed Projects on Google Drive]
 https://drive.google.com/drive/folders/16GjQN28ZyjdEEJeas8OYdE9Q4yOKuG2d?usp=sharing <br>
 
-
-Applied AI for Business and Technology – A hands-on machine learning portfolio demonstrating data preprocessing, predictive modeling, neural networks, NLP, and model evaluation.
